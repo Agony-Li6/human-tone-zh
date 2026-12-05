@@ -1,42 +1,41 @@
 # human-tone-zh
 
-把中文写成人话：去掉"找补"，去掉 AI 腔，写完之后还能自己判断像不像人写的。
+把中文写成人话。去掉“找补”，去掉 AI 腔，写完之后还能自己判断像不像人写的。
 
-作者：human-writing-Chinese
-许可：MIT
+作者：human-writing-Chinese · 许可：MIT
 
-## 仓库简介（GitHub 的 About 直接抄这段）
+## 它解决什么
 
-> 中文写作 skill：按母语者的习惯写报告和文章，去掉"找补"与 AI 腔，附 AI 文本判断清单、15 组对照案例和一篇完整范文。
+- 报告写出来像 AI 生成的，句式整齐，到处下定义，每段结尾都要升华一句。
+- 一句话说完还要补一句解释，越写越虚，读的人也不知道重点在哪。
+- 拿不准一篇中文是人写的还是 AI 写的。
 
-英文一句：A Chinese writing skill that removes AI-flavored prose, hedge-heavy sentences and definitional filler, with a checklist for spotting AI-written text.
+## 里面有什么
 
-推荐 Topics：`writing` `chinese` `skill` `ai-writing` `prompt` `report`
+| 文件 | 说明 |
+| --- | --- |
+| `SKILL.md` | 什么时候用、三条底线、开头到结尾的写法、自检清单、判断方法 |
+| `references/writing-rules.md` | 17 条写作要求、逐句教学细则、从范文里学到的语气 |
+| `references/before-after.md` | 15 组“原句、改后、为什么”对照 |
+| `references/sample.md` | 一篇约 1000 字的完整范文，含闲笔 |
+| `references/ai-detection.md` | 10 条判断清单、4 个判例、2 次判错的教训 |
 
-## 装在哪
+## 安装
 
-放进 agent 的 skills 目录，保留 `SKILL.md` 和 `references/`：
+| 环境 | 路径 |
+| --- | --- |
+| Claude Code | `~/.claude/skills/human-tone-zh/` |
+| DeepSeek Harness | `~/.dsh/skills/human-tone-zh/` |
 
-- Claude Code：`~/.claude/skills/human-tone-zh/`
-- DeepSeek Harness：`~/.dsh/skills/human-tone-zh/`
+目录名要和 `SKILL.md` 里的 `name` 一致，否则 agent 认不出来。
 
-装完确认一下：
-
-```text
-~/.claude/skills/human-tone-zh/SKILL.md
-~/.claude/skills/human-tone-zh/references/writing-rules.md
-~/.claude/skills/human-tone-zh/references/before-after.md
-~/.claude/skills/human-tone-zh/references/sample.md
-~/.claude/skills/human-tone-zh/references/ai-detection.md
-```
-
-## 怎么用
+## 用法
 
 - 写作：把体裁、字数、格式要求和素材一起给它，缺的素材它会先问。
-- 改稿：把原稿发过去，说一句"按 human-tone-zh 改"。
-- 审稿：把待判断的文本发过去，问"是不是 AI 写的"。
+- 改稿：把原稿发过去，说“按 human-tone-zh 改”。
+- 审稿：把文本发过去，问“是不是 AI 写的”。
 
-## 改一段给你看
+## 改一段看看
 
 改前：
 
@@ -46,34 +45,7 @@
 
 > 我想弄清楚高三、高考那些经历给我留下了什么，如今又是怎样看待自己的。现在，我确实弄清楚了。
 
-两处毛病：先把内容归纳成"两件事"再判断，像提纲；结尾留一句金句。改后先说想弄清什么，末尾落一个结果。
-
-## 里面有什么
-
-| 文件 | 内容 |
-| --- | --- |
-| `SKILL.md` | 什么时候用、三条底线、开头到结尾的写法、自检、判断方法、流程 |
-| `references/writing-rules.md` | 全部写作要求、十七轮教学细则、范文里学到的语气 |
-| `references/before-after.md` | 十五组"原句 / 改后 / 为什么" |
-| `references/sample.md` | 一篇完整范文，含闲笔与不体面的细节 |
-| `references/ai-detection.md` | 判断清单、四个判例、两次判错的教训 |
-
-## 目录
-
-```text
-human-tone-zh/
-├── SKILL.md
-├── README.md
-├── LICENSE
-├── CHANGELOG.md
-├── .gitignore
-├── .gitattributes
-└── references/
-    ├── writing-rules.md
-    ├── before-after.md
-    ├── sample.md
-    └── ai-detection.md
-```
+两处毛病：先把内容归纳成“两件事”再判断，像提纲；结尾留了一句金句。改后先说想弄清什么，末尾落一个结果。
 
 ## 来源
 
@@ -81,7 +53,7 @@ human-tone-zh/
 
 ## 贡献
 
-欢迎提 issue 补案例。新增案例请按"原句 / 改后 / 为什么"三行写，不要只贴改后。
+欢迎提 issue 补案例。新案例按“原句、改后、为什么”三行写，不要只贴改后。
 
 ## 许可
 
